@@ -1,3 +1,12 @@
+> [!NOTE]
+> **This is an unofficial fork of [qianyiai/KuroCat](https://github.com/qianyiai/KuroCat).**
+> For official releases, downloads and support, use the [original repository](https://github.com/qianyiai/KuroCat) and [kurocat.org](https://kurocat.org/).
+>
+> **Differences from the original:**
+> - New UI language: French (`fr-FR`) — desktop, installer, piano and Android
+> - New UI language: Italian (`it-IT`) — desktop, installer, piano and Android
+> - English README by default (Simplified Chinese moved to [docs/i18n/README.zh-CN.md](./docs/i18n/README.zh-CN.md))
+
 <div align="center">
   <img src="docs/kurocat-icon.png" alt="KuroCat" width="64" height="64" />
   <h1>KuroCat — Open-Source 3D Desktop Typing Cat &amp; AI Companion</h1>
